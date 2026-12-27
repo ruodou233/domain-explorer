@@ -36,14 +36,21 @@ git clone https://github.com/ruodou233/domain-explorer.git ~/.claude/skills/doma
 
 克隆到对应的 skill 目录，或在 prompt 中引用 `SKILL.md` 全文即可。
 
-## 反馈与作者
+<!-- skill-support -->
+<a id="skill-help"></a>
 
-这个 skill 我长期维护。如果你有修改方案、发现问题、或者改出了更好的版本，欢迎通过以下任一渠道找到我：
+## 需要帮忙，或想给我提个建议？
 
-- GitHub：本仓库提 issue 或 PR
-- 小红书：错误乱码
-- 微信公众号：能工智人错误乱码
-- B站：若逗道人
+我是错误乱码。这个技能免费分享给你。
+
+你入门时绕过的弯路，可能正好是这份指南没讲清楚的地方。告诉我你当时想先弄懂什么。
+
+遇到困难或想提建议，可以[在 GitHub 公开留言](https://github.com/ruodou233/domain-explorer/issues/new)，也欢迎直接提 PR。哪怕只留一句话也行。不用 GitHub 的话，在小红书找「错误乱码」、微信公众号找「能工智人错误乱码」，或在 B 站找「若逗道人」。
+
+不知道怎么写，就跟助手说“帮我把刚才的问题整理成给作者的留言”。先看草稿，删掉隐私再发送。只在聊天里说，我还收不到。
+
+**[查看版本](https://github.com/ruodou233/domain-explorer/tags)** · [更新说明](https://github.com/ruodou233/domain-explorer/releases)　想让助手用时自动检查，可以说“以后用这个技能时，允许检查 GitHub 上的新版”。支持运行 Python 3.9+ 的助手可用技能目录里的 `python3 -I scripts/skill_update.py --online` 读取本仓库的公开版本清单，结果按仓库在本机缓存 24 小时。GitHub 能看到请求来源，脚本不上传对话或本地文件，也不会安装更新。可以说“以后不用提示，也不要检查更新”。
+<!-- /skill-support -->
 
 ## 相关 Skill 推荐
 
